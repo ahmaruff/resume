@@ -134,6 +134,24 @@ a:hover {
     }
 }
 
+#about {
+    margin-top: 1rem;
+}
+
+#skills {
+    margin-top: 0.6rem;
+    margin-bottom: 0.6rem;
+}
+
+ul {
+    text-align: left;
+    padding-left: 28px;
+}
+
+li {
+    text-align: left;
+}
+
 article h2 {
     border-bottom: 1px solid #000000;
     margin-bottom: 8px;
